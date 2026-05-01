@@ -15,7 +15,7 @@ func main() {
 	}
 	defer db.Close()
 
-	// run the migration..
+	//run the migration..Hi my first commit
 	if err := database.RunMigration(db); err != nil {
 		log.Fatal(err)
 	}
